@@ -1,0 +1,38 @@
+# 箧笥（qiesi）— pocketbase 收编版
+
+> 箧笥 — 收编存档与社区延续版 of pocketbase/pocketbase (Open Source realtime backend in 1 file)
+
+## About
+
+- Upstream project: https://github.com/pocketbase/pocketbase
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- apis/
+- cmd/
+- core/
+- docs/
+- examples/
+- forms/
+- mails/
+- migrations/
+
+## Key files
+- .gitignore
+- .goreleaser.yaml
+- ACKNOWLEDGMENTS.md
+- CHANGELOG.md
+- CHANGELOG_08_15.md
+- CHANGELOG_16_22.md
+- CHANGELOG_23_39.md
+- CONTRIBUTING.md
+- LICENSE.md
+- Makefile

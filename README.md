@@ -1,5 +1,8 @@
 # 箧笥（qiesi）— pocketbase 收编版
 
+![upstream](https://github.com/pocketbase/pocketbase) · license `MIT` · community preservation fork
+
+
 > 原项目：[pocketbase/pocketbase](https://github.com/pocketbase/pocketbase)（61,594★）· Open Source realtime backend in 1 file。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
